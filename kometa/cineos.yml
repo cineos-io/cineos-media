@@ -1,0 +1,32 @@
+# From CINEOS (cineosio.com): films found by the feeling they leave, with a written reason for each.
+collections:
+  "Films that feel like a long quiet afternoon":
+    summary: "Unhurried, small in scale and gentle on the body, with something that stays with you after. From CINEOS (cineosio.com): films found by the feeling they leave, with a written reason for each."
+    tmdb_movie: [976893, 15080, 11832, 153, 337703, 896, 129112, 844, 666277, 43423, 144, 44379, 370755, 30017, 43771, 194, 804, 519010, 558582, 191714]
+    collection_order: custom
+    sync_mode: sync
+  "Films where everyone has their reasons":
+    summary: "No clear villain: people do harm for reasons you can follow, and the film leaves the verdict open. From CINEOS (cineosio.com): films found by the feeling they leave, with a written reason for each."
+    tmdb_movie: [24171, 505192, 35797, 336808, 93, 10775, 186975, 254320, 471707, 4497, 659, 348674, 2009, 475557, 1069193, 549509, 55368, 28, 3114, 30017]
+    collection_order: custom
+    sync_mode: sync
+  "Films about being alone in a big world":
+    summary: "Solitude felt in the body: one person, a lot of space, and a slow ache that lingers. From CINEOS (cineosio.com): films found by the feeling they leave, with a written reason for each."
+    tmdb_movie: [690, 674324, 31056, 352162, 131836, 26617, 41804, 86829, 851, 41050, 11481, 1987, 152601, 11710, 805, 31417, 475557, 44115, 42096, 26638]
+    collection_order: custom
+    sync_mode: sync
+  "Warm films about people together":
+    summary: "Hopeful, communal and light on the shoulders, with a release at the end. From CINEOS (cineosio.com): films found by the feeling they leave, with a written reason for each."
+    tmdb_movie: [9427, 89, 15121, 11224, 1075, 28874, 18, 1879, 11881, 11230, 3078, 85, 34106, 455, 11631, 346648, 32054, 17661, 3109, 31175]
+    collection_order: custom
+    sync_mode: sync
+  "Films that feel like a dream you can see":
+    summary: "Images first: the beauty is the feeling, and the world bends away from the everyday. From CINEOS (cineosio.com): films found by the feeling they leave, with a written reason for each."
+    tmdb_movie: [45706, 81, 110416, 149871, 162, 792307, 149, 33320, 20123, 9550, 785398, 146, 10515, 354912, 11906, 916224, 128, 892, 454, 79]
+    collection_order: custom
+    sync_mode: sync
+  "Films that are hard to sit through and hard to forget":
+    summary: "Tense in the body, heavy and unsettling, and still with you days later. From CINEOS (cineosio.com): films found by the feeling they leave, with a written reason for each."
+    tmdb_movie: [6977, 803, 931, 31414, 57120, 16672, 270926, 7345, 326382, 406, 1807, 23160, 29845, 143, 975, 10238, 128, 10754, 549509, 81401]
+    collection_order: custom
+    sync_mode: sync

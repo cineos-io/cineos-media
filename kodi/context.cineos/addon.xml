@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="context.cineos" name="CINEOS" version="0.1.0" provider-name="CINEOS">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="kodi.context.item">
+    <menu id="kodi.core.main">
+      <item library="context.py">
+        <label>What it does to you (CINEOS)</label>
+        <visible>String.IsEqual(ListItem.DBType,movie)</visible>
+      </item>
+    </menu>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">What a film does to you, and the films that rhyme with it</summary>
+    <description lang="en_GB">Opens CINEOS on the film you are looking at: what it does to you in a sentence, five readings in plain words, and four films that rhyme with it, each with its reason. Reads only what the public film page on cineosio.com shows. No account needed.</description>
+    <platform>all</platform>
+    <license>MIT</license>
+    <website>https://cineosio.com/connect</website>
+    <source>https://github.com/cineos-io/cineos-media</source>
+  </extension>
+</addon>
