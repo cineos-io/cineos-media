@@ -45,10 +45,10 @@ libraries:
 
 Four of the collections are also public lists on MDBList, ready for any tool that reads MDBList (Kometa, Riven, Overseerr and others):
 
-- [Films that feel like a long quiet afternoon](https://mdblist.com/lists/akshayjoyinfo/films-that-feel-like-a-long-quiet-afternoon)
-- [Films where everyone has their reasons](https://mdblist.com/lists/akshayjoyinfo/films-where-everyone-has-their-reasons)
-- [Films about being alone in a big world](https://mdblist.com/lists/akshayjoyinfo/films-about-being-alone-in-a-big-world)
-- [Films that are hard to sit through and hard to forget](https://mdblist.com/lists/akshayjoyinfo/films-that-are-hard-to-sit-through-and-hard-to-forget)
+- [Films that feel like a long quiet afternoon](https://mdblist.com/lists/cineos/films-that-feel-like-a-long-quiet-afternoon)
+- [Films where everyone has their reasons](https://mdblist.com/lists/cineos/films-where-everyone-has-their-reasons)
+- [Films about being alone in a big world](https://mdblist.com/lists/cineos/films-about-being-alone-in-a-big-world)
+- [Films that are hard to sit through and hard to forget](https://mdblist.com/lists/cineos/films-that-are-hard-to-sit-through-and-hard-to-forget)
 
 ## What CINEOS serves
 
